@@ -1,0 +1,4 @@
+line 4: pages must be a whole number
+line 7: pages must be from 1 to 300
+line 9: expected 2 values
+line 10: pages must be from 1 to 300
